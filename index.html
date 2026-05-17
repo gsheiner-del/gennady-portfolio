@@ -14,23 +14,10 @@
     gtag('config', 'G-9M60ZTR8GY');
   </script>
 
+  <link rel="stylesheet" href="style.css">
   <style>
-    /* ── Reset & Base ── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+    /* index-only overrides (none needed right now) */
     :root {
-      --navy:      #0d1f3c;
-      --navy-mid:  #152a4e;
-      --navy-light:#1e3a6e;
-      --teal:      #2a9fd6;
-      --teal-light:#4ab8ea;
-      --white:     #ffffff;
-      --gray-light:#f4f6f9;
-      --gray-mid:  #e2e8f0;
-      --gray-text: #64748b;
-      --body-text: #334155;
-      --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    }
 
     html { scroll-behavior: smooth; }
 
@@ -524,7 +511,6 @@
   <!-- ── Navigation ── -->
   <nav>
     <div class="nav-inner">
-      <a href="#hero" class="nav-logo">G.<span>Sheiner</span></a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
@@ -632,59 +618,43 @@
       <span class="section-label">Work</span>
       <h2 class="section-title">Portfolio &amp; Projects</h2>
       <div class="section-divider"></div>
-      <div class="cards-grid">
+      <p style="font-size:1rem;color:var(--gray-text);margin-bottom:2rem;max-width:680px;line-height:1.75;">
+        Nine real-world cases across three categories — click any to read the detailed breakdown of challenge, approach, and outcome.
+      </p>
+      <div class="category-grid">
 
-        <!-- Card 1 -->
-        <div class="card">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <!-- Category 1 -->
+        <a href="cases-account.html" class="category-card">
+          <div class="cat-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           </div>
-          <h3 class="card-title">Partner Ecosystem Development</h3>
-          <p class="card-desc">
-            Built and managed technology partner ecosystems — including partner mapping, enablement programs,
-            agreement structuring (NDA/MOU/MSA), training plans, joint value propositions, and regional GTM alignment.
-            Turned cold partnerships into active pipeline contributors.
-          </p>
-        </div>
+          <span class="cat-badge">4 Cases</span>
+          <h3 class="cat-title">Account Development &amp; Trusted Advisory</h3>
+          <p class="cat-desc">Long-term customer relationships, consultative engagement, and C-level trusted advisor experience across telecom, utilities, and critical infrastructure.</p>
+          <span class="cat-link">View Cases →</span>
+        </a>
 
-        <!-- Card 2 -->
-        <div class="card">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/><path d="M7 10h2m2 0h2m2 0h2"/></svg>
+        <!-- Category 2 -->
+        <a href="cases-ecosystem.html" class="category-card">
+          <div class="cat-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="19" cy="19" r="3"/><circle cx="5" cy="19" r="3"/><line x1="12" y1="8" x2="5" y2="16"/><line x1="12" y1="8" x2="19" y2="16"/></svg>
           </div>
-          <h3 class="card-title">Private Networks &amp; Wireless Solutions</h3>
-          <p class="card-desc">
-            Worked on end-to-end private networking solutions combining private 4G/5G, FWA, microwave, mmWave,
-            and ecosystem technologies for enterprise and critical infrastructure use cases — from design and
-            deployment through managed services.
-          </p>
-        </div>
+          <span class="cat-badge">3 Cases</span>
+          <h3 class="cat-title">Partner Ecosystem &amp; Strategic Alliances</h3>
+          <p class="cat-desc">Building, enabling, and operationalizing technology partner ecosystems — from agreement structure and enablement to joint GTM execution across regions.</p>
+          <span class="cat-link">View Cases →</span>
+        </a>
 
-        <!-- Card 3 -->
-        <div class="card">
-          <div class="card-icon">
+        <!-- Category 3 -->
+        <a href="cases-strategy.html" class="category-card">
+          <div class="cat-icon">
             <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           </div>
-          <h3 class="card-title">Strategic Business Development</h3>
-          <p class="card-desc">
-            Led business development initiatives with global partners, system integrators, technology vendors,
-            and regional sales teams to identify opportunities, structure commercial models, and build repeatable
-            sales and partner motions at scale.
-          </p>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="card">
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3 class="card-title">Telecom, Cybersecurity &amp; Defense Markets</h3>
-          <p class="card-desc">
-            Connected technical, commercial, and partner-led strategies across telecom, OT/cybersecurity, defense,
-            utilities, oil &amp; gas, mining, and smart city verticals — with experience working across EMEA, LATAM,
-            and North America.
-          </p>
-        </div>
+          <span class="cat-badge">2 Cases</span>
+          <h3 class="cat-title">Market Strategy &amp; Business Development</h3>
+          <p class="cat-desc">Territory analysis, market entry, competitive positioning, and strategic BD — including a case study of a well-executed deal that was still lost, and why.</p>
+          <span class="cat-link">View Cases →</span>
+        </a>
 
       </div>
     </div>
@@ -718,9 +688,8 @@
       <div class="section-divider"></div>
       <div class="contact-card">
         <p class="contact-intro">
-          Open to conversations about Business Development, Partner Ecosystem, Sales Leadership,
-          and Strategic Partnerships roles — particularly in telecom, private networks, cybersecurity, defense,
-          and enterprise technology.
+          Open to conversations about Business Development, Partner Ecosystem, Account Management,
+          and Strategic Partnerships roles — across complex B2B technology markets and enterprise environments.
         </p>
 
         <div class="contact-row">
@@ -729,6 +698,15 @@
           </div>
           <div class="contact-detail">
             <a href="mailto:gsheiner@gmail.com">gsheiner@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="contact-detail">
+            <a href="tel:+972549287262">+972 54 928 7262</a>
           </div>
         </div>
 
@@ -772,3 +750,16 @@
     // Close menu on link click (mobile)
     links.querySelectorAll('a').forEach(a => {
       a.addEventListener('click', () => links.classList.remove('open'));
+    });
+
+    // Shrink nav on scroll (optional visual refinement)
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () => {
+      nav.style.boxShadow = window.scrollY > 40
+        ? '0 2px 20px rgba(0,0,0,0.3)'
+        : 'none';
+    });
+  </script>
+
+</body>
+</html>
